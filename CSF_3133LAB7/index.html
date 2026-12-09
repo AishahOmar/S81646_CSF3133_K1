@@ -1,0 +1,236 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>My Personal Portfolio</title>
+
+    <link rel="stylesheet" href="exercise.css">
+</head>
+
+<body>
+
+    <!-- SIDE NAVIGATION -->
+    <nav class="side-nav">
+        <a href="#home">Home</a>
+        <a href="#about">About Me</a>
+        <a href="#slideshow">Gallery</a>
+        <a href="#progress">My Skills</a>
+        <a href="#faq">FAQ</a>
+        <a href="#contact">Contact</a>
+    </nav>
+
+
+    <!-- MAIN CONTENT -->
+    <main class="main-content">
+
+        <!-- 1. TRANSPARENT IMAGE TEXT -->
+        <section id="home" class="hero">
+
+            <img src="background.jpg" alt="Portfolio Background">
+
+            <div class="overlay-text">
+                <h1>Welcome to My Portfolio</h1>
+                <p>Explore My Journey in Computing</p>
+            </div>
+
+        </section>
+
+
+        <!-- 2. FORM ON IMAGE -->
+        <section id="contact" class="form-section">
+
+            <div class="form-background">
+
+                <img src="sea.jpeg" alt="Background Image">
+
+                <div class="form-container">
+
+                    <h2>Contact Me</h2>
+
+                    <form id="contact-form">
+
+                        <label for="name">Name</label>
+                        <input type="text" id="name"
+                            placeholder="Enter your name" required>
+
+                        <label for="email">Email</label>
+                        <input type="email" id="email"
+                            placeholder="Enter your email" required>
+
+                        <label for="message">Message</label>
+                        <textarea id="message"
+                            placeholder="Enter your message"
+                            rows="4" required></textarea>
+
+                        <button type="submit">Send Message</button>
+
+                    </form>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- 3. PROFILE CARD -->
+        <section id="about" class="about-section">
+
+            <h2>About Me</h2>
+
+            <div class="profile-card">
+
+                <img src="aishah.jpg"
+                    alt="My Profile Picture"
+                    class="profile-image">
+
+                <p class="profile-name">Nur Aishah binti Omar</p>
+
+                <p class="profile-title">Computing Student</p>
+
+                <p class="profile-education">
+                    Bachelor of Computer Science (Maritime Informatics)
+                </p>
+
+                <div class="social-links">
+                    <a href="#">Facebook</a>
+                    <a href="#">Instagram</a>
+                    <a href="#">LinkedIn</a>
+                    <a href="#">GitHub</a>
+                </div>
+
+                <button class="contact-btn"
+                    onclick="location.href='#contact'">
+                    Contact Me
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- 4. AUTOMATIC SLIDESHOW -->
+        <section id="slideshow" class="gallery-section">
+
+            <h2>My Gallery</h2>
+
+            <div class="slideshow-container">
+
+                <div class="slide fade">
+                    <img src="image1.jpeg" alt="Gallery Image 1">
+                </div>
+
+                <div class="slide fade">
+                    <img src="image2.jpeg" alt="Gallery Image 2">
+                </div>
+
+                <div class="slide fade">
+                    <img src="image.jpeg" alt="Gallery Image ">
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- 5. PROGRESS BAR -->
+        <section id="progress" class="skills-section">
+
+            <h2>My Skills</h2>
+
+            <div class="progress-item">
+                <p>HTML</p>
+
+                <div class="progress-container">
+                    <div class="progress-bar" style="width: 80%;">
+                        80%
+                    </div>
+                </div>
+            </div>
+
+            <div class="progress-item">
+                <p>CSS</p>
+
+                <div class="progress-container">
+                    <div class="progress-bar" style="width: 70%;">
+                        70%
+                    </div>
+                </div>
+            </div>
+
+            <div class="progress-item">
+                <p>JavaScript</p>
+
+                <div class="progress-container">
+                    <div class="progress-bar" style="width: 60%;">
+                        60%
+                    </div>
+                </div>
+            </div>
+
+            <button id="increase-progress">
+                Increase Progress
+            </button>
+
+        </section>
+
+
+        <!-- 6. COLLAPSIBLE SECTION -->
+        <section id="faq" class="faq-section">
+
+            <h2>Frequently Asked Questions</h2>
+
+            <button class="collapsible">
+                What is my course?
+            </button>
+
+            <div class="content">
+                <p>
+                    I am studying Computer Science.
+                    I am interested in web development
+                    and programming.
+                </p>
+            </div>
+
+            <button class="collapsible">
+                What are my interests?
+            </button>
+
+            <div class="content">
+                <p>
+                    I enjoy learning programming,
+                    designing websites and exploring
+                    new technologies.
+                </p>
+            </div>
+
+            <button class="collapsible">
+                What are my future goals?
+            </button>
+
+            <div class="content">
+                <p>
+                    My goal is to improve my programming
+                    skills and become a professional
+                    software developer.
+                </p>
+            </div>
+
+        </section>
+
+
+        <!-- FOOTER -->
+        <footer>
+            <p>© 2026 My Personal Portfolio. All Rights Reserved.</p>
+        </footer>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
