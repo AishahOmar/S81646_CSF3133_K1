@@ -1,0 +1,552 @@
+
+/* =========================================
+   PANTAI PERMAI RESORT
+   CUSTOM BOOTSTRAP THEME
+========================================= */
+
+
+/* 1. BOOTSTRAP THEME CUSTOMIZATION */
+
+:root {
+    --bs-primary: #0E7490;
+    --bs-primary-rgb: 14, 116, 144;
+
+    --bs-body-font-family: "Poppins", Arial, sans-serif;
+    --bs-body-color: #22333B;
+    --bs-body-bg: #ffffff;
+
+    --bs-link-color: #0E7490;
+    --bs-link-hover-color: #0B3C49;
+
+    --brand: #0E7490;
+    --brand-dark: #0B3C49;
+    --brand-sand: #FDF6E7;
+    --brand-accent: #F2B544;
+}
+
+
+/* 2. GENERAL SETTINGS */
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 78px;
+}
+
+body {
+    font-family: var(--bs-body-font-family);
+    color: var(--bs-body-color);
+    line-height: 1.6;
+}
+
+h1, h2, h3, h4, h5, .navbar-brand {
+    font-family: "Playfair Display", Georgia, serif;
+    font-weight: 700;
+}
+
+.section-padding {
+    padding: 5rem 0;
+}
+
+.section-label {
+    color: var(--brand);
+    text-transform: uppercase;
+    font-size: .78rem;
+    font-weight: 600;
+    letter-spacing: 2px;
+    margin-bottom: .5rem;
+}
+
+.section-title {
+    color: var(--brand-dark);
+    margin-bottom: 1rem;
+}
+
+.section-title::after {
+    content: "";
+    display: block;
+    width: 48px;
+    height: 3px;
+    background: var(--brand-accent);
+    margin-top: .7rem;
+}
+
+.text-center .section-title::after {
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.section-intro {
+    color: #65747a;
+}
+
+
+/* 3. NAVIGATION BAR */
+
+.resort-navbar {
+    background: var(--brand-dark);
+    box-shadow: 0 3px 14px rgba(11, 60, 73, .16);
+}
+
+.navbar-brand {
+    font-size: 1.4rem;
+}
+
+.resort-logo {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 30px;
+    height: 30px;
+
+    border-radius: 50%;
+
+    color: var(--brand-dark);
+    background: var(--brand-accent);
+
+    font-size: 1.1rem;
+}
+
+.resort-navbar .nav-link {
+    color: rgba(255, 255, 255, .82);
+    margin: 0 .25rem;
+    transition: color .3s ease;
+}
+
+.resort-navbar .nav-link:hover,
+.resort-navbar .nav-link.active {
+    color: var(--brand-accent);
+}
+
+
+/* 4. CUSTOM BUTTON */
+
+.btn-brand {
+    --bs-btn-color: var(--brand-dark);
+    --bs-btn-bg: var(--brand-accent);
+    --bs-btn-border-color: var(--brand-accent);
+
+    --bs-btn-hover-color: var(--brand-dark);
+    --bs-btn-hover-bg: #ffc95e;
+    --bs-btn-hover-border-color: #ffc95e;
+
+    --bs-btn-focus-shadow-rgb: 242, 181, 68;
+
+    --bs-btn-active-color: var(--brand-dark);
+    --bs-btn-active-bg: #e5a52e;
+    --bs-btn-active-border-color: #e5a52e;
+
+    font-weight: 600;
+
+    transition: transform .2s ease, box-shadow .2s ease;
+}
+
+.btn-brand:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 14px rgba(11, 60, 73, .18);
+}
+
+.btn-outline-brand {
+    color: var(--brand);
+    border: 1px solid var(--brand);
+    font-weight: 500;
+    transition: .3s ease;
+}
+
+.btn-outline-brand:hover {
+    color: #fff;
+    background: var(--brand);
+}
+
+
+/* 5. HERO CAROUSEL */
+
+.hero-slide {
+    min-height: 540px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    position: relative;
+
+    color: #fff;
+
+    overflow: hidden;
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+
+    padding: 5rem 0;
+
+    text-shadow: 0 2px 8px rgba(0, 0, 0, .25);
+}
+
+.hero-content h1,
+.hero-content h2 {
+    max-width: 950px;
+    margin: 0 auto 1rem;
+    font-weight: 700;
+}
+
+.hero-kicker {
+    color: var(--brand-accent);
+    text-transform: uppercase;
+    font-weight: 600;
+    letter-spacing: 2px;
+}
+
+
+/* Slide 1 Gradient */
+
+.hero-one {
+    background-image: linear-gradient(
+        135deg,
+        #0b3c49,
+        #0e7490 55%,
+        #63b6b8
+    );
+}
+
+
+/* Slide 2 Gradient */
+
+.hero-two {
+    background-image: linear-gradient(
+        135deg,
+        #0b3c49,
+        #287d83 55%,
+        #e0b76b
+    );
+}
+
+
+/* Slide 3 Gradient */
+
+.hero-three {
+    background-image: linear-gradient(
+        135deg,
+        #103b50,
+        #167b8c 50%,
+        #70aeb0
+    );
+}
+
+
+/* Carousel Indicators */
+
+.carousel-indicators [data-bs-target] {
+    width: 28px;
+    height: 4px;
+    border: 0;
+}
+
+
+/* 6. ABOUT SECTION */
+
+.about-illustration {
+    width: 100%;
+    height: 350px;
+
+    object-fit: cover;
+
+    border-radius: 15px;
+
+    box-shadow: 0 12px 30px rgba(11, 60, 73, .12);
+}
+
+
+/* 7. ROOMS SECTION */
+
+.rooms-section {
+    background: var(--brand-sand);
+}
+
+
+/* Room Cards */
+
+.room-card {
+    border: 1px solid rgba(11, 60, 73, .12);
+    border-radius: 12px;
+
+    overflow: hidden;
+
+    box-shadow: 0 5px 18px rgba(11, 60, 73, .06);
+
+    transition: transform .25s ease, box-shadow .25s ease;
+}
+
+
+/* Card Hover Animation */
+
+.room-card:hover {
+    transform: translateY(-7px);
+
+    box-shadow: 0 12px 25px rgba(11, 60, 73, .14);
+}
+
+
+/* Room Picture Placeholder */
+
+.room-picture {
+    height: 190px;
+
+    position: relative;
+
+    overflow: hidden;
+
+    padding: 0;
+
+    background: #d7e9e8;
+}
+
+.room-picture img {
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+
+    transition: transform .4s ease;
+}
+
+.room-card:hover .room-picture img {
+    transform: scale(1.05);
+}
+
+
+/* Picture Title */
+
+.room-picture span {
+    position: absolute;
+
+    bottom: 15px;
+    left: 15px;
+
+    color: white;
+
+    font-family: "Playfair Display", Georgia, serif;
+
+    font-size: 20px;
+    font-weight: bold;
+
+    text-shadow: 0 2px 6px black;
+}
+
+
+/* Room Card Content */
+
+.room-card .card-title {
+    color: var(--brand-dark);
+}
+
+.room-card .card-footer {
+    background: #fff;
+    border-top: 1px solid rgba(11, 60, 73, .08);
+}
+
+.featured-room {
+    border: 2px solid var(--brand-accent);
+}
+
+
+/* 8. FAQ ACCORDION */
+
+.accordion {
+    --bs-accordion-active-bg: #e5f3f4;
+    --bs-accordion-active-color: var(--brand-dark);
+
+    --bs-accordion-btn-focus-box-shadow:
+        0 0 0 .2rem rgba(14, 116, 144, .15);
+}
+
+.accordion-button {
+    font-weight: 500;
+}
+
+
+/* 9. BOOKING FORM */
+
+.booking-form {
+    background: #fff;
+
+    border: 1px solid rgba(11, 60, 73, .12);
+    border-radius: 14px;
+
+    padding: 2rem;
+
+    box-shadow: 0 8px 26px rgba(11, 60, 73, .07);
+}
+
+.form-label {
+    font-weight: 500;
+    color: var(--brand-dark);
+}
+
+.form-control:focus,
+.form-select:focus {
+    border-color: var(--brand);
+
+    box-shadow: 0 0 0 .2rem rgba(14, 116, 144, .15);
+}
+
+
+/* 10. MODAL */
+
+.modal-header {
+    background: var(--brand-sand);
+}
+
+.modal-title {
+    color: var(--brand-dark);
+}
+
+
+/* 11. FOOTER */
+
+.resort-footer {
+    background: var(--brand-dark);
+
+    color: #fff;
+
+    padding: 55px 0 20px;
+
+    margin-top: 0;
+}
+
+
+/* Footer Headings */
+
+.footer-heading {
+    color: var(--brand-accent);
+
+    font-family: "Playfair Display", Georgia, serif;
+
+    font-size: 20px;
+    font-weight: 700;
+
+    margin-bottom: 20px;
+}
+
+
+/* Footer Paragraphs */
+
+.resort-footer p {
+    color: rgba(255, 255, 255, .85);
+
+    font-size: 14px;
+
+    line-height: 1.8;
+}
+
+.footer-info {
+    margin-top: 15px;
+}
+
+
+/* Footer Quick Links */
+
+.footer-links {
+    list-style: none;
+
+    padding: 0;
+    margin: 0;
+}
+
+.footer-links li {
+    margin-bottom: 12px;
+}
+
+.footer-links a {
+    color: rgba(255, 255, 255, .85);
+
+    text-decoration: none;
+
+    font-size: 14px;
+
+    transition: color .3s ease, padding-left .3s ease;
+}
+
+.footer-links a:hover {
+    color: var(--brand-accent);
+    padding-left: 6px;
+}
+
+
+/* Footer Divider */
+
+.footer-line {
+    border: 0;
+
+    border-top: 1px solid rgba(255, 255, 255, .3);
+
+    margin: 30px 0 20px;
+}
+
+
+/* Footer Copyright */
+
+.footer-bottom {
+    text-align: center;
+}
+
+.footer-bottom p {
+    margin-bottom: 0;
+    font-size: 13px;
+}
+
+
+/* 12. RESPONSIVE DESIGN */
+
+@media (max-width: 767.98px) {
+
+    .section-padding {
+        padding: 3.5rem 0;
+    }
+
+    .hero-slide {
+        min-height: 440px;
+    }
+
+    .hero-content h1,
+    .hero-content h2 {
+        font-size: clamp(2.2rem, 9vw, 3.2rem);
+    }
+
+    .about-illustration {
+        height: 280px;
+    }
+
+    .booking-form {
+        padding: 1.25rem;
+    }
+
+    .resort-footer {
+        padding: 40px 0 20px;
+    }
+
+    .footer-heading {
+        margin-bottom: 12px;
+    }
+
+}
+
+
+/* 13. REDUCE MOTION FOR ACCESSIBILITY */
+
+@media (prefers-reduced-motion: reduce) {
+
+    html {
+        scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after {
+        transition-duration: .01ms !important;
+        animation-duration: .01ms !important;
+        animation-iteration-count: 1 !important;
+    }
+
+}
